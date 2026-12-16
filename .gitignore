@@ -1,0 +1,47 @@
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Кеши и байткод Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Секреты и локальные настройки
+.env
+.env.*
+*.key
+secrets.json
+config_local.py
+
+# Векторная база данных (пересоздаётся из murmansk_pages при первом запуске)
+chroma_db_single/
+
+# Кеш ответов и промежуточные обработанные данные
+data/cache.pkl
+data/parsed_pages_single/
+
+# Локальная база мест с геокоординатами (не хранится в репозитории)
+places_geo_yandex.json
+
+# Логи и отчёты об ошибках парсинга
+*.log
+murmansk_data/errors.txt
+
+# Выходные файлы генератора тест-кейсов
+test_cases_output.csv
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+desktop.ini
